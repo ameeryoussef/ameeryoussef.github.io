@@ -34,11 +34,10 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="High Water">
-  <script type="module" crossorigin src="/assets/home-DCFB6DPP.js"></script>
-  <link rel="modulepreload" crossorigin href="/assets/basemap-yrAwoAEw.js">
-  <link rel="modulepreload" crossorigin href="/assets/port-search-DS9xLfl8.js">
-  <link rel="modulepreload" crossorigin href="/assets/names-CpjC3EsM.js">
-  <link rel="stylesheet" crossorigin href="/assets/basemap-DZxFGo_C.css">
+  <script type="module" crossorigin src="/assets/home-BLhIzqB7.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/port-search-CJk2XrON.js">
+  <link rel="modulepreload" crossorigin href="/assets/names-ChTeS9E4.js">
+  <link rel="stylesheet" crossorigin href="/assets/port-search-afE5nU3J.css">
 </head>
 <body>
   <main id="phone">
@@ -81,13 +80,14 @@
         <div id="mini"></div>
         <div id="mini-mk"></div>
         <div id="mini-msg" hidden></div>
-        <div id="mini-name" class="mono" aria-hidden="true"></div>
         <div class="expand" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="oklch(0.33 0.04 240)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4H20v5.5M20 4l-6.2 6.2M9.5 20H4v-5.5M4 20l6.2-6.2"/></svg>
         </div>
       </a>
       <!-- Outside the link, not inside it: a link cannot contain a link, and the parser
            splits the chart in two if it does — which breaks the shared map (Motion 3c). -->
+      <!-- The station's name opens the station picker; outside the link for the same reason. -->
+      <button type="button" id="mini-name" class="mono" aria-label="Change station" hidden><span id="mini-name-t"></span><svg class="pick-chev" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4.5l3 3 3-3"/></svg></button>
       <div class="mini-attrib mono">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a></div>
 
       <div id="metrics">

@@ -14,10 +14,10 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="High Water">
-  <script type="module" crossorigin src="/assets/chart-epGH0KI9.js"></script>
-  <link rel="modulepreload" crossorigin href="/assets/basemap-yrAwoAEw.js">
-  <link rel="modulepreload" crossorigin href="/assets/names-CpjC3EsM.js">
-  <link rel="stylesheet" crossorigin href="/assets/basemap-DZxFGo_C.css">
+  <script type="module" crossorigin src="/assets/chart-DkH-t0zw.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/port-search-CJk2XrON.js">
+  <link rel="modulepreload" crossorigin href="/assets/names-ChTeS9E4.js">
+  <link rel="stylesheet" crossorigin href="/assets/port-search-afE5nU3J.css">
 </head>
 <body>
   <!-- The full map (October handoff, option 1b): the chart edge to edge, with the
@@ -34,10 +34,10 @@
         <a id="exit" href="/" aria-label="Exit full map">
           <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="oklch(0.33 0.04 240)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14h6v6M20 10h-6V4M14 10l6-6M10 14l-6 6"/></svg>
         </a>
-        <div class="tc-name">
-          <div class="mono" id="st-lbl">NEAREST STATION</div>
-          <div id="station">–</div>
-        </div>
+        <button type="button" class="tc-name" id="tc-name" aria-label="Change station">
+          <span class="mono" id="st-lbl">NEAREST STATION</span>
+          <span id="station-row"><span id="station">–</span><svg class="pick-chev" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4.5l3 3 3-3"/></svg></span>
+        </button>
         <div class="tc-wxbtn" data-to="weather" role="button" tabindex="0" aria-label="Weather detail">
           <svg id="tc-sky" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></svg>
           <div class="tc-wx">

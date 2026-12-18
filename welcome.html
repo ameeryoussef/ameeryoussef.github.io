@@ -14,9 +14,9 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="High Water">
-  <script type="module" crossorigin src="/assets/welcome-b8pvMvha.js"></script>
-  <link rel="modulepreload" crossorigin href="/assets/port-search-CJk2XrON.js">
-  <link rel="stylesheet" crossorigin href="/assets/port-search-afE5nU3J.css">
+  <script type="module" crossorigin src="/assets/welcome-DDncQdRr.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/port-search-I4JD6vce.js">
+  <link rel="stylesheet" crossorigin href="/assets/port-search-BhE_bZen.css">
 </head>
 <body>
   <!-- First run (handoff 10-23): three screens, skippable on the first two. -->
@@ -32,7 +32,16 @@
       <div class="ob-home">
         <h2 class="ob-q" id="ob-q">Where do you usually leave from?</h2>
         <div id="ob-search" aria-labelledby="ob-q"></div>
-        <p class="ob-foot">You can change this anytime in Settings.</p>
+      </div>
+      <div class="ob-home" style="padding-top: 22px">
+        <h2 class="ob-q" id="ob-bq">What are you on?</h2>
+        <div id="ob-boat" class="seg ob-boat" role="group" aria-labelledby="ob-bq">
+          <button data-b="power" type="button">POWER</button>
+          <button data-b="small" type="button">SMALL SAIL</button>
+          <button data-b="keel" type="button">KEELBOAT</button>
+        </div>
+        <p class="ob-foot" id="ob-boat-note"></p>
+        <p class="ob-foot">You can change both anytime in Settings.</p>
       </div>
       <div class="ob-spacer"></div>
       <button class="ob-primary" type="button" data-next>Continue</button>
@@ -42,12 +51,7 @@
     <section class="ob-screen" data-step="2" aria-label="Reading the colors" hidden>
       <div class="ob-progress" aria-hidden="true"><span class="on"></span><span class="on"></span><span></span></div>
       <h2 class="ob-title">Reading the colors</h2>
-      <div class="ob-legend">
-        <div class="ob-state" data-s="placid">Placid<i></i></div><div class="ob-def">Flat water, barely a breeze.</div>
-        <div class="ob-state" data-s="calm">Calm<i></i></div><div class="ob-def">Light wind, a small ripple.</div>
-        <div class="ob-state" data-s="chop">Chop<i></i></div><div class="ob-def">Workable but bumpy, often wind against the tide.</div>
-        <div class="ob-state" data-s="rough">Rough<i></i></div><div class="ob-def">Stay in. Conditions are unpleasant or dangerous. Includes Small Craft Advisories.</div>
-      </div>
+      <div class="ob-legend" id="ob-legend"></div>
       <div class="ob-divider" style="margin: 16px 0 14px"></div>
       <div class="ob-chips"><div id="daily-days" role="tablist" aria-label="Day"></div></div>
       <p class="ob-help" style="padding-top: 8px">Each day takes the color of its daylight hours. Tap one to see the forecast.</p>
